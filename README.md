@@ -69,20 +69,7 @@ Building and studying LLM-agent execution engines for automated penetration test
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
 
-### ☸️ Kubernetes Developer Tooling
-A VS Code extension that helps engineers reason about Kubernetes changes *before* they hit the cluster — with a research paper in progress.
-
-</td>
-<td width="50%" valign="top">
-
-### 📡 EcoLink — Final Year Project
-Hybrid off-grid **LoRa mesh** + opportunistic **cloud sync** for traveller safety & SOS. Each traveller's phone + node pair is a peer in the mesh. Flutter app ✅ → hardware & firmware next.
-
-</td>
-</tr>
 </table>
 
 ---
